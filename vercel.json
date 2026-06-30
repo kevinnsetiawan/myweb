@@ -45,6 +45,7 @@
         "LOG_CHANNEL": "stderr",
         "SESSION_DRIVER": "cookie",
         "SESSION_FILES": "/tmp/sessions",
-        "FILESYSTEM_DISK": "local"
+        "FILESYSTEM_DISK": "local",
+        "TRUSTED_PROXIES": "*"
     }
 }

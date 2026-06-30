@@ -31,10 +31,10 @@
     "env": {
         "APP_ENV": "production",
         "APP_DEBUG": "false",
-        "APP_URL": "https://project-web-portofolio.vercel.app",
-        "APP_KEY": "base64:YOUR_APP_KEY_HERE",
+        "APP_URL": "https://myweb-portfolio-nine.vercel.app",
+        "APP_KEY": "base64:3E3O+b8SyjGFVg98lNWxdspoIjk3aIshih1jGL+P91g=",
         "DB_CONNECTION": "sqlite",
-        "DB_DATABASE": "database/database.sqlite",
+        "DB_DATABASE": "/tmp/database.sqlite",
         "APP_CONFIG_CACHE": "/tmp/config.php",
         "APP_EVENTS_CACHE": "/tmp/events.php",
         "APP_PACKAGES_CACHE": "/tmp/packages.php",

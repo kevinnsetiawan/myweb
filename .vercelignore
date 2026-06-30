@@ -1,5 +1,4 @@
 public/index.php
-database/database.sqlite
 .env
 storage
 tests

@@ -30,7 +30,7 @@ class ProjectSeeder extends Seeder
             'title' => 'Web Absensi SMP GIKI 2 Surabaya',
             'description' => 'Bertindak sebagai Project Manager dalam pembuatan sistem absensi berbasis web untuk SMP GIKI 2 Surabaya. Mengelola tim dan memastikan fitur berjalan sesuai kebutuhan sekolah.',
             'image' => null,
-            'url' => 'https://github.com/kevinnsetiawan/Web_Absensi',
+            'url' => 'https://www.absensigiki.com',
             'tech_stack' => 'Project Management, Web Development'
         ]);
 

@@ -1,254 +1,286 @@
 @extends('layouts.app')
 
 @section('content')
-    <!-- Hero Section -->
     <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
         <div class="container hero-container">
             <div class="hero-content">
-                <p class="hero-subtitle">Hi, I'm <span class="typing-text"></span></p>
-                <h1 class="hero-title">Building Digital <br> Experiences</h1>
-                <p class="hero-desc">
+                <div class="hero-badge reveal">
+                    <span class="dot"></span>
+                    Terbuka untuk Kesempatan
+                </div>
+                <h1 class="hero-title reveal" style="transition-delay: 0.1s;">
+                    Membangun Pengalaman<br>Digital
+                </h1>
+                <p class="hero-desc reveal" style="transition-delay: 0.2s;">
                     Saya seorang mahasiswa IT di Telkom University Surabaya.
                     Saya bersemangat dalam membangun pengalaman digital yang luar biasa dan produk yang bermanfaat.
                 </p>
-                <div class="hero-btns">
-                    <a href="#projects" class="btn btn-primary">View Work</a>
-                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                <div class="hero-btns reveal" style="transition-delay: 0.3s;">
+                    <a href="{{ route('projects.index') }}" class="btn btn-primary">Lihat Karyaku</a>
+                    <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+                </div>
+                <div class="hero-stats reveal" style="transition-delay: 0.4s;">
+                    <div>
+                        <div class="hero-stat-value"><span class="stat-number" data-target="6">0</span><span class="suffix">+</span></div>
+                        <div class="hero-stat-label">Proyek</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-value"><span class="stat-number" data-target="3">0</span><span class="suffix">+</span></div>
+                        <div class="hero-stat-label">Organisasi</div>
+                    </div>
+                    <div>
+                        <div class="hero-stat-value"><span class="stat-number" data-target="10">0</span><span class="suffix">+</span></div>
+                        <div class="hero-stat-label">Teknologi</div>
+                    </div>
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="hero-img-wrapper" data-tilt>
+            <div class="hero-visual reveal" style="transition-delay: 0.2s;">
+                <div class="hero-img-wrap" data-tilt>
                     <img src="{{ asset('images/profile.jpg') }}" alt="Kevin Setiawan">
                 </div>
+                <div class="hero-tech-icons">
+                    <div class="hero-tech-icon"><i class="fab fa-laravel"></i></div>
+                    <div class="hero-tech-icon"><i class="fab fa-js"></i></div>
+                    <div class="hero-tech-icon"><i class="fab fa-python"></i></div>
+                    <div class="hero-tech-icon"><i class="fab fa-php"></i></div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="reveal">
+    <section id="about">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content" style="display: flex; gap: 3rem; align-items: center; justify-content: center;">
-                <div class="about-text" style="max-width: 600px; text-align: center; color: var(--text-muted);">
-                    <p style="margin-bottom: 1rem;">
-                        Hello! My name is Kevin and I enjoy creating things that live on the internet. 
-                        My interest in web development started back when I decided to try editing custom Tumblr themes — 
-                        turns out hacking together HTML & CSS is pretty fun!
+            <div class="section-header reveal">
+                <span class="section-label">Tentang</span>
+                <h2 class="section-title">Siapa Saya</h2>
+                <p class="section-sub">Perkenalan singkat tentang saya dan perjalanan saya</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text-content reveal-left">
+                    <p>
+                        Halo! Saya Kevin, seorang mahasiswa Teknologi Informasi di Telkom University Surabaya.
+                        Ketertarikan saya pada pengembangan web dimulai ketika saya mencoba mengedit tema Tumblr kustom &mdash;
+                        ternyata bermain-main dengan HTML &amp; CSS itu sangat menyenangkan!
                     </p>
                     <p>
-                        Fast-forward to today, and I've had the privilege of working on various projects. 
-                        My main focus these days is building accessible, inclusive products and digital experiences 
-                        for a variety of clients.
+                        Hingga saat ini, saya telah mengerjakan berbagai proyek, mulai dari aplikasi mobile, analisis sentimen,
+                        hingga platform e-commerce. Fokus utama saya adalah membangun produk digital yang aksesibel, inklusif,
+                        dan memberikan pengalaman terbaik bagi pengguna.
                     </p>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Organization Section -->
-    <section id="organization" class="reveal">
-        <div class="container">
-            <h2 class="section-title">Organizational History</h2>
-            <div class="card-grid">
-                <!-- Org 3 (Current) -->
-                <div class="card">
-                    <div style="color: var(--primary); font-size: 1.2rem; margin-bottom: 0.5rem;">Sekarang</div>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Ketua Umum</h3>
-                    <p style="color: var(--text-muted); font-weight: 600; margin-bottom: 1rem;">Unit Kerohanian Kristen Telkom University Surabaya</p>
-                    <p style="color: var(--text-muted);">Memimpin organisasi kerohanian, mengkoordinir pengurus, dan bertanggung jawab atas seluruh kegiatan dan visi misi unit.</p>
-                </div>
-                
-                <!-- Org 2 -->
-                <div class="card">
-                    <div style="color: var(--primary); font-size: 1.2rem; margin-bottom: 0.5rem;">2025 - 2026</div>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Staff Kementrian Agama</h3>
-                    <p style="color: var(--text-muted); font-weight: 600; margin-bottom: 1rem;">BEM Telkom University Surabaya</p>
-                    <p style="color: var(--text-muted);">Bertanggung jawab dalam memfasilitasi kegiatan keagamaan mahasiswa dan menjaga kerukunan antar umat beragama di lingkungan kampus.</p>
-                </div>
-
-                <!-- Org 1 -->
-                <div class="card">
-                    <div style="color: var(--primary); font-size: 1.2rem; margin-bottom: 0.5rem;">2024 - 2025</div>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Staff Kementrian Luar Negri</h3>
-                    <p style="color: var(--text-muted); font-weight: 600; margin-bottom: 1rem;">BEM Telkom University Surabaya</p>
-                    <p style="color: var(--text-muted);">Menjalin hubungan eksternal BEM dengan institusi lain, serta mengelola program kerja yang berkaitan dengan kolaborasi dan diplomasi mahasiswa.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="reveal">
-        <div class="container">
-            <h2 class="section-title">Education History</h2>
-            <div class="card-grid">
-                <!-- University -->
-                <div class="card">
-                    <i class="fas fa-graduation-cap" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Telkom University Surabaya</h3>
-                    <p style="color: var(--text-muted); font-weight: 600;">Sarjana (S1)</p>
-                    <p style="color: var(--text-muted);">Sekarang</p>
-                </div>
-
-                <!-- High School -->
-                <div class="card">
-                    <i class="fas fa-school" style="font-size: 2rem; color: var(--secondary); margin-bottom: 1rem;"></i>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">SMAK Setia Bakti Ruteng</h3>
-                    <p style="color: var(--text-muted); font-weight: 600;">Sekolah Menengah Atas</p>
-                </div>
-
-                <!-- Middle School -->
-                <div class="card">
-                    <i class="fas fa-book-reader" style="font-size: 2rem; color: var(--text-muted); margin-bottom: 1rem;"></i>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">SMPK Immaculata Ruteng</h3>
-                    <p style="color: var(--text-muted); font-weight: 600;">Sekolah Menengah Pertama</p>
-                </div>
-
-                <!-- Elementary School -->
-                <div class="card">
-                    <i class="fas fa-child" style="font-size: 2rem; color: var(--text-muted); margin-bottom: 1rem;"></i>
-                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">SDK Ruteng 5</h3>
-                    <p style="color: var(--text-muted); font-weight: 600;">Sekolah Dasar</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="reveal" style="background: rgba(255,255,255,0.02);">
-        <div class="container">
-            <h2 class="section-title">Technological Skills</h2>
-            <div class="skills-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 2rem; text-align: center;">
-                <div class="skill-card card">
-                    <i class="fab fa-html5" style="font-size: 3rem; color: #e34c26; margin-bottom: 1rem;"></i>
-                    <h3>HTML5</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fab fa-css3-alt" style="font-size: 3rem; color: #264de4; margin-bottom: 1rem;"></i>
-                    <h3>CSS3</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fab fa-js" style="font-size: 3rem; color: #f0db4f; margin-bottom: 1rem;"></i>
-                    <h3>JavaScript</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fab fa-php" style="font-size: 3rem; color: #8993be; margin-bottom: 1rem;"></i>
-                    <h3>PHP</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fab fa-laravel" style="font-size: 3rem; color: #ff2d20; margin-bottom: 1rem;"></i>
-                    <h3>Laravel</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fas fa-database" style="font-size: 3rem; color: #00758f; margin-bottom: 1rem;"></i>
-                    <h3>MySQL</h3>
-                </div>
-                <!-- Data Analyst Skills -->
-                <div class="skill-card card">
-                    <i class="fas fa-code" style="font-size: 3rem; color: #e34c26; margin-bottom: 1rem;"></i>
-                    <h3>Web Development</h3>
-                </div>
-                <!-- Mobile Developer Skills -->
-                <div class="skill-card card">
-                    <i class="fas fa-mobile-alt" style="font-size: 3rem; color: #a4ce3a; margin-bottom: 1rem;"></i>
-                    <h3>Mobile Development</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fab fa-android" style="font-size: 3rem; color: #3ddc84; margin-bottom: 1rem;"></i>
-                    <h3>Android</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fas fa-bolt" style="font-size: 3rem; color: #42a5f5; margin-bottom: 1rem;"></i>
-                    <h3>Flutter</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fab fa-python" style="font-size: 3rem; color: #3776ab; margin-bottom: 1rem;"></i>
-                    <h3>Python</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fas fa-chart-line" style="font-size: 3rem; color: #2ecc71; margin-bottom: 1rem;"></i>
-                    <h3>Data Analysis</h3>
-                </div>
-                <div class="skill-card card">
-                    <h3>R Language</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fas fa-code" style="font-size: 3rem; color: #555555; margin-bottom: 1rem;"></i>
-                    <h3>C</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fas fa-code" style="font-size: 3rem; color: #00599C; margin-bottom: 1rem;"></i>
-                    <h3>C++</h3>
-                </div>
-                <div class="skill-card card">
-                    <i class="fab fa-golang" style="font-size: 3rem; color: #00ADD8; margin-bottom: 1rem;"></i>
-                    <h3>Golang</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Projects Preview (Static for now, dynamic later) -->
-    <section id="projects" class="reveal">
-        <div class="container">
-            <h2 class="section-title">Some Things I've Built</h2>
-            <div class="card-grid">
-                @forelse($projects as $project)
-                <div class="card">
-                     <!-- Image placeholder -->
-                    <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">{{ $project->title }}</h3>
-                    <p style="color: var(--text-muted); margin-bottom: 1rem;">{{ Str::limit($project->description, 100) }}</p>
-                    <div class="tech-stack" style="margin-bottom: 1.5rem; font-size: 0.9rem; color: var(--primary);">
-                        {{ $project->tech_stack }}
+                <div class="about-stats reveal-right">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="10">0</div>
+                        <div class="stat-label">Proyek Selesai</div>
                     </div>
-                    <a href="{{ $project->url ?? '#' }}" class="btn btn-outline" style="font-size: 0.9rem; padding: 0.5rem 1rem;">Visit Project</a>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="5">0</div>
+                        <div class="stat-label">Stack Teknologi</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="3">0</div>
+                        <div class="stat-label">Tahun Belajar</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Pengalaman</span>
+                <h2 class="section-title">Riwayat Organisasi</h2>
+                <p class="section-sub">Perjalanan kepemimpinan dan organisasi saya</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Sekarang</div>
+                    <h3 class="timeline-title">Ketua Umum</h3>
+                    <div class="timeline-org">Unit Kerohanian Kristen Telkom University Surabaya</div>
+                    <p class="timeline-desc">Memimpin organisasi kerohanian, mengkoordinir pengurus, dan bertanggung jawab atas seluruh kegiatan dan visi misi unit.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2025 &mdash; 2026</div>
+                    <h3 class="timeline-title">Staff Kementrian Agama</h3>
+                    <div class="timeline-org">BEM Telkom University Surabaya</div>
+                    <p class="timeline-desc">Bertanggung jawab dalam memfasilitasi kegiatan keagamaan mahasiswa dan menjaga kerukunan antar umat beragama di lingkungan kampus.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2024 &mdash; 2025</div>
+                    <h3 class="timeline-title">Staff Kementrian Luar Negri</h3>
+                    <div class="timeline-org">BEM Telkom University Surabaya</div>
+                    <p class="timeline-desc">Menjalin hubungan eksternal BEM dengan institusi lain, serta mengelola program kerja yang berkaitan dengan kolaborasi dan diplomasi mahasiswa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Pendidikan</span>
+                <h2 class="section-title">Perjalanan Akademik</h2>
+                <p class="section-sub">Dari SD hingga universitas</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Sekarang</div>
+                    <h3 class="timeline-title">Telkom University Surabaya</h3>
+                    <div class="timeline-org">Sarjana (S1) &mdash; Teknologi Informasi</div>
+                    <p class="timeline-desc">Sedang menempuh pendidikan sarjana di bidang Teknologi Informasi, dengan fokus pada rekayasa perangkat lunak dan pengembangan web.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Lulus</div>
+                    <h3 class="timeline-title">SMAK Setia Bakti Ruteng</h3>
+                    <div class="timeline-org">Sekolah Menengah Atas</div>
+                    <p class="timeline-desc">Menyelesaikan pendidikan menengah dengan fokus pada sains dan matematika.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Lulus</div>
+                    <h3 class="timeline-title">SMPK Immaculata Ruteng</h3>
+                    <div class="timeline-org">Sekolah Menengah Pertama</div>
+                    <p class="timeline-desc">Menyelesaikan pendidikan sekolah menengah pertama.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Lulus</div>
+                    <h3 class="timeline-title">SDK Ruteng 5</h3>
+                    <div class="timeline-org">Sekolah Dasar</div>
+                    <p class="timeline-desc">Menyelesaikan pendidikan sekolah dasar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Keahlian</span>
+                <h2 class="section-title">Keahlian Teknologi</h2>
+                <p class="section-sub">Teknologi dan alat yang saya gunakan</p>
+            </div>
+            <div class="skills-grid reveal">
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fab fa-html5" style="color:#e34c26;"></i> HTML5 &amp; CSS3</span><span class="skill-percent">90%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fab fa-js" style="color:#f0db4f;"></i> JavaScript</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fab fa-php" style="color:#8993be;"></i> PHP &amp; Laravel</span><span class="skill-percent">88%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="88%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fas fa-database" style="color:#00758f;"></i> MySQL / SQL</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fab fa-python" style="color:#3776ab;"></i> Python</span><span class="skill-percent">87%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="87%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fas fa-mobile-alt" style="color:#42a5f5;"></i> Mobile Dev</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fas fa-chart-line" style="color:#2ecc71;"></i> Data Analysis</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fas fa-code" style="color:#00599C;"></i> C / C++</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fab fa-golang" style="color:#00ADD8;"></i> Golang</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fas fa-shield-alt" style="color:#00E5FF;"></i> Cybersecurity</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header"><span class="skill-name"><i class="fas fa-laptop-code" style="color:#818cf8;"></i> Web Development</span><span class="skill-percent">85%</span></div>
+                    <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Proyek</span>
+                <h2 class="section-title">Beberapa Hal yang Telah Saya Buat</h2>
+                <p class="section-sub">Proyek unggulan yang baru-baru ini saya kerjakan</p>
+            </div>
+            <div class="project-grid">
+                @forelse($projects as $project)
+                <div class="project-card glass-card reveal" style="transition-delay: {{ $loop->index * 0.1 }}s;">
+                    <h3 class="project-title">{{ $project->title }}</h3>
+                    <p class="project-desc">{{ Str::limit($project->description, 120) }}</p>
+                    <div class="project-tech">
+                        @foreach(explode(',', $project->tech_stack ?? '') as $tech)
+                        <span class="tech-tag">{{ trim($tech) }}</span>
+                        @endforeach
+                    </div>
+                    <a href="{{ $project->url ?? '#' }}" class="btn btn-outline btn-sm" target="_blank">Kunjungi Proyek <i class="fas fa-arrow-right"></i></a>
                 </div>
                 @empty
-                <div class="card" style="grid-column: 1 / -1; text-align: center;">
-                    <p>No projects found yet. (Seed the database!)</p>
+                <div class="project-card glass-card" style="grid-column: 1 / -1; text-align: center;">
+                    <p style="color: var(--text-muted);">No projects found yet. Seed the database!</p>
                 </div>
                 @endforelse
             </div>
-            <div style="text-align: center; margin-top: 3rem;">
-                <a href="{{ route('projects.index') }}" class="btn btn-primary">View All Projects</a>
+            <div style="text-align: center; margin-top: 3rem;" class="reveal">
+                <a href="{{ route('projects.index') }}" class="btn btn-primary">Lihat Semua Proyek <i class="fas fa-arrow-right"></i></a>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="reveal">
+    <section id="contact">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
-                
-                <!-- Email -->
-                <a href="mailto:setiawankevin530@gmail.com" class="card" style="text-decoration: none; text-align: center;">
-                    <i class="fas fa-envelope" style="font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem;"></i>
-                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Email</h3>
-                    <p style="color: var(--text-muted); font-size: 0.9rem;">setiawankevin530@gmail.com</p>
+            <div class="section-header reveal">
+                <span class="section-label">Kontak</span>
+                <h2 class="section-title">Hubungi Saya</h2>
+                <p class="section-sub">Jangan ragu untuk menghubungi saya untuk peluang atau sekadar mengobrol</p>
+            </div>
+            <div class="contact-grid reveal">
+                <a href="mailto:setiawankevin530@gmail.com" class="contact-card">
+                    <span class="contact-icon" style="color: var(--primary);"><i class="fas fa-envelope"></i></span>
+                    <h3 class="contact-label">Email</h3>
+                    <p class="contact-value">setiawankevin530@gmail.com</p>
                 </a>
-
-                <!-- WhatsApp -->
-                <a href="https://wa.me/6282236039191" target="_blank" class="card" style="text-decoration: none; text-align: center;">
-                    <i class="fab fa-whatsapp" style="font-size: 2.5rem; color: #25D366; margin-bottom: 1rem;"></i>
-                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">WhatsApp / HP</h3>
-                    <p style="color: var(--text-muted); font-size: 0.9rem;">+62 822-3603-9191</p>
+                <a href="https://wa.me/6282236039191" target="_blank" class="contact-card">
+                    <span class="contact-icon" style="color: #25D366;"><i class="fab fa-whatsapp"></i></span>
+                    <h3 class="contact-label">WhatsApp</h3>
+                    <p class="contact-value">+62 822-3603-9191</p>
                 </a>
-
-                <!-- Instagram -->
-                <a href="https://instagram.com/kevinnstwn" target="_blank" class="card" style="text-decoration: none; text-align: center;">
-                    <i class="fab fa-instagram" style="font-size: 2.5rem; color: #E1306C; margin-bottom: 1rem;"></i>
-                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">Instagram</h3>
-                    <p style="color: var(--text-muted); font-size: 0.9rem;">@kevinnstwn</p>
+                <a href="https://instagram.com/kevinnstwn" target="_blank" class="contact-card">
+                    <span class="contact-icon" style="color: #E1306C;"><i class="fab fa-instagram"></i></span>
+                    <h3 class="contact-label">Instagram</h3>
+                    <p class="contact-value">@kevinnstwn</p>
                 </a>
-
-                <!-- LinkedIn -->
-                <a href="https://www.linkedin.com/in/kevin-imanuel-setiawan-5b9a46295/" target="_blank" class="card" style="text-decoration: none; text-align: center;"> <!-- Assuming URL based on name, can be adjusted -->
-                    <i class="fab fa-linkedin" style="font-size: 2.5rem; color: #0077B5; margin-bottom: 1rem;"></i>
-                    <h3 style="font-size: 1.2rem; margin-bottom: 0.5rem;">LinkedIn</h3>
-                    <p style="color: var(--text-muted); font-size: 0.9rem;">Kevin Imanuel Setiawan</p>
+                <a href="https://www.linkedin.com/in/kevin-imanuel-setiawan-5b9a46295/" target="_blank" class="contact-card">
+                    <span class="contact-icon" style="color: #0077B5;"><i class="fab fa-linkedin"></i></span>
+                    <h3 class="contact-label">LinkedIn</h3>
+                    <p class="contact-value">Kevin Imanuel Setiawan</p>
                 </a>
-
             </div>
         </div>
     </section>
